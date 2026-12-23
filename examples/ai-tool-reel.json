@@ -1,0 +1,67 @@
+{
+  "audience": "Online sellers who hate being on camera",
+  "caption": "Still paying for product shoots?\nOne photo + one line = a ready ad video.\nFree plan limit: 3 videos per day with watermark.\nComment VIDEO and I will send the tool name and settings.",
+  "cta": "Comment VIDEO",
+  "goal": "comments",
+  "hashtags": [
+    "#aitools",
+    "#onlineselling",
+    "#productvideo",
+    "#reelsmarketing",
+    "#ecommercetips",
+    "#aivideo",
+    "#smallbusiness"
+  ],
+  "hooks": [
+    "You do not need a camera to make product videos anymore.",
+    "One product photo in, a full ad video out.",
+    "Sellers, stop paying for product shoots you can generate."
+  ],
+  "length_seconds": 30,
+  "scenes": [
+    {
+      "ai_prompt": "Vertical 9:16 video, a young online seller at a desk holding a smartphone showing a product ad, bright window light, slow push-in, realistic, 4 seconds. Negative: blurry, extra fingers, watermark.",
+      "end": 4,
+      "on_screen_text": "No camera. Still selling.",
+      "start": 0,
+      "visual": "Talking head, then hard cut to a finished product video playing on a phone.",
+      "voiceover": "You do not need a camera to make product videos anymore."
+    },
+    {
+      "end": 9,
+      "on_screen_text": "Step 1: upload one photo",
+      "start": 4,
+      "visual": "Screen recording: upload photo, choose template, zoom on the click.",
+      "voiceover": "Take one clear product photo. Upload it to the tool and pick a template."
+    },
+    {
+      "end": 14,
+      "on_screen_text": "Step 2: one line of text",
+      "start": 9,
+      "visual": "Screen recording typing the line, then preview starts playing.",
+      "voiceover": "Write one line about your product. The tool adds movement, text, and music."
+    },
+    {
+      "start": 14,
+      "end": 19,
+      "voiceover": "Here is the result. Same product, but now it moves.",
+      "on_screen_text": "Before photo, after video",
+      "visual": "Before photo on left, generated video on right, same framing."
+    },
+    {
+      "start": 19,
+      "end": 24,
+      "voiceover": "Text, music, and movement are already added for you.",
+      "on_screen_text": "Text + music included",
+      "visual": "Close-up of the finished video playing full screen."
+    },
+    {
+      "end": 30,
+      "on_screen_text": "Comment VIDEO",
+      "start": 24,
+      "visual": "Talking head pointing down at comments, product video playing behind.",
+      "voiceover": "Comment VIDEO and I will send you the tool name and my exact settings."
+    }
+  ],
+  "topic": "Free AI tool that turns product photos into ad videos"
+}
